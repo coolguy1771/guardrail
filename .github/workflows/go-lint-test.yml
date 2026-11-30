@@ -62,7 +62,7 @@ jobs:
 
       - name: Check coverage threshold
         if: matrix.os == 'ubuntu-latest'
-        uses: vladopajic/go-test-coverage@d4177aaab9307eb783516275d495c01254da2fb9 # v2.16.0
+        uses: vladopajic/go-test-coverage@ea9375dbb658d88563d407afcf2a02463c81edea # v2.23.1
         with:
           profile: coverage.out
           local-prefix: github.com/${{ github.repository }}
